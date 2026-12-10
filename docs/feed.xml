@@ -12,7 +12,7 @@
     <itunes:summary>Sermons from Christ's Church of Starke in Starke, Florida. New messages each week, with an archive going back to 2011.</itunes:summary>
     <language>en-us</language>
     <copyright>© Christ's Church of Starke</copyright>
-    <lastBuildDate>Sun, 06 Dec 2026 10:30:00 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 18:30:00 -0500</lastBuildDate>
     <generator>ccos-podcast</generator>
     <itunes:author>Christ's Church of Starke</itunes:author>
     <itunes:owner>
@@ -33,6 +33,19 @@
     <podcast:locked owner="ccofstarke@ccofstarke.com">yes</podcast:locked>
     <podcast:guid>ca5b17a4-1381-587b-bd30-7e4f7aa20fed</podcast:guid>
     <podcast:medium>podcast</podcast:medium>
+    <item>
+      <title>Growing in Grace: What Precedes Growth? | Jason Crawford</title>
+      <description>Wednesday evening, December 9, 2026. Preached by Jason Crawford at Christ's Church of Starke.</description>
+      <itunes:summary>Wednesday evening, December 9, 2026. Preached by Jason Crawford at Christ's Church of Starke.</itunes:summary>
+      <pubDate>Wed, 09 Dec 2026 18:30:00 -0500</pubDate>
+      <enclosure url="https://sermons.ccofstarke.com/120926pm.mp3" length="15368910" type="audio/mpeg"/>
+      <guid isPermaLink="false">ccofstarke-120926pm</guid>
+      <link>https://www.ccofstarke.com/sermons</link>
+      <itunes:author>Jason Crawford</itunes:author>
+      <itunes:duration>2326</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>The Ministry of John the Baptist | Jason Crawford</title>
       <description>Sunday morning, December 6, 2026. Preached by Jason Crawford at Christ's Church of Starke.</description>
